@@ -2,12 +2,12 @@ from typing import Optional, Any
 import threading
 import os
 from ctypes import *
-from MvImport.CameraParams_const import *
-from MvImport.CameraParams_header import *
-from MvImport.MvCameraControl_class import *
-from MvImport.MvErrorDefine_const import *
-from MvImport.MvISPErrorDefine_const import *
-from MvImport.PixelType_header import *
+from .MvImport.CameraParams_const import *
+from .MvImport.CameraParams_header import *
+from .MvImport.MvCameraControl_class import *
+from .MvImport.MvErrorDefine_const import *
+from .MvImport.MvISPErrorDefine_const import *
+from .MvImport.PixelType_header import *
 
 
 class DeviceManager:

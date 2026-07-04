@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hikrobot-sdk"       
+version = "0.1.1"
+description = "Python wrapper for Hikrobot MVS cameras"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+  { name="Yuvjeet", email="yuvjeet.work@gmail.com" }
+]
+license = { text = "MIT" }
+
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Yuvjeet/hikrobot-sdk"
